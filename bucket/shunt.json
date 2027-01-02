@@ -1,5 +1,5 @@
 {
-    "version": "0.9.0.1572",
+    "version": "0.9.0.1682",
     "description": "Standalone CLI runner for Shunter .flowbook CI and build pipelines",
     "homepage": "https://getshunter.github.io/",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/getshunter/shunter/releases/download/v0.9.0.1572/shunt-0.9.0.1572-windows-x64.zip",
-            "hash": "ae42987f539bbca6ae59da1b530f70caffc1c85c29bbfdc57892c5593983d5aa"
+            "url": "https://github.com/getshunter/shunter/releases/download/v0.9.0.1682/shunt-0.9.0.1682-windows-x64.zip",
+            "hash": "57d5159d182a5c0d44aa7891ba109931bf8bfa4453c155aa4c56bbf52b441a9a"
         }
     },
     "bin": "bin\\shunt.exe",
